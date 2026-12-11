@@ -1,5 +1,7 @@
 # 跨境长安李哥 · 18条选品方法
 
+## Cross-Border Lige · 18 Product Selection Methods
+
 Shopee/TikTok 博主选品理念整理，通用方法论。
 
 打开 `index.html` 即可使用，无需安装。
